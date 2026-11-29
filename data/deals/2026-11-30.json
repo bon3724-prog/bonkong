@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-30",
+  "created_at": "2026-11-29T20:33+09:00",
+  "status": "draft",
+  "headline": "연말 혜택·세일 4가지",
+  "items": [
+    {
+      "category": "지원금",
+      "title": "문화누리카드 발급 오늘 마감",
+      "who": "기초생활수급자·차상위계층 6세 이상",
+      "benefit": "1인 연 15만원 (13~18세·60~64세 1만원 추가)",
+      "deadline": "2026-11-30",
+      "deadline_note": "발급은 11.30까지, 사용은 12.31까지",
+      "how": "주민센터 방문 또는 누리집·앱 신청",
+      "source_name": "문화체육관광부",
+      "source_url": "https://www.mcst.go.kr/kor/s_policy/subPolicy/cultureart/cultureart06.jsp",
+      "checked": "2026-11-29 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "올리브영 연말 올영세일",
+      "who": "올리브영 이용 고객 누구나",
+      "benefit": "어워즈 특가·반값 특가·99특가·할인 쿠폰",
+      "deadline": "2026-12-05",
+      "deadline_note": "11.29부터 7일간, 올해 마지막 올영세일",
+      "how": "올리브영에서 세일 상품 구매",
+      "source_name": "CJ올리브영 공식 보도자료",
+      "source_url": "https://corp.oliveyoung.com/ko/newsroom/press/386",
+      "checked": "2026-11-29 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "경기 살리기 통큰 세일",
+      "who": "경기 참여 상권에서 지역화폐 결제자",
+      "benefit": "결제액 최대 20% 페이백, 기간 최대 6만원",
+      "deadline": "2026-12-10",
+      "deadline_note": "12.4 시작, 예산 소진 시 조기 종료 …",
+      "how": "경기지역화폐 카드·앱 결제 시 자동 환급",
+      "source_name": "경기도",
+      "source_url": "https://gnews.gg.go.kr/news/news_detail.do?number=202611260921276058C052&s_code=C052",
+      "checked": "2026-11-29 공식 페이지 확인"
+    },
+    {
+      "category": "지원금",
+      "title": "에너지바우처 연내 신청",
+      "who": "기초수급 가구 중 노인·영유아·장애인 등",
+      "benefit": "1인 295,200원~4인 이상 701,300원",
+      "deadline": "2026-12-31",
+      "deadline_note": "소득·세대원 기준 모두 충족해야 함",
+      "how": "행정복지센터 방문 또는 복지로 온라인",
+      "source_name": "한국에너지공단 에너지바우처",
+      "source_url": "https://www.energyv.or.kr/info/support_info.do",
+      "checked": "2026-11-29 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    455,
+    456
+  ],
+  "tg_sent_at": 1795952351
+}
