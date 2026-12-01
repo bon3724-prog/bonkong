@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "created_at": "2026-12-01T22:45+09:00",
+  "status": "draft",
+  "headline": "12월 치킨 주문 덤 챙기기",
+  "items": [
+    {
+      "category": "할인",
+      "title": "멕시카나 앱 치필링 반 마리 증정",
+      "who": "멕시카나 앱으로 치킨 주문하는 누구나",
+      "benefit": "치킨 구매 시 치필링 반 마리 무료 증정",
+      "deadline": "2026-12-31",
+      "deadline_note": "12/1(화)~12/31(목), 세부 조건…",
+      "how": "멕시카나 앱에서 치킨 주문",
+      "source_name": "멕시카나 공식 공지(12월 프로모션)",
+      "source_url": "https://www.mexicana.co.kr/community/notice.asp?mode=view&idx=35734",
+      "checked": "2026-12-01 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    473,
+    474
+  ],
+  "tg_sent_at": 1796131443
+}
