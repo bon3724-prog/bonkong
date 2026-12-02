@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-03",
+  "created_at": "2026-12-02T18:40+09:00",
+  "status": "draft",
+  "headline": "이번 주 할인 2가지",
+  "items": [
+    {
+      "category": "할인",
+      "title": "11번가 레고 최대 35% 할인",
+      "who": "11번가 이용 고객",
+      "benefit": "레고 300여종 최대 35% 할인",
+      "deadline": "2026-12-04",
+      "deadline_note": "10만원 이상 결제 시 레고 스타터팩 1종…",
+      "how": "11번가 레고 기획전에서 구매",
+      "source_name": "11번가 공식 보도자료",
+      "source_url": "https://www.11stcorp.com/pr/detail?contentId=1860",
+      "checked": "2026-12-02 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "11번가 12월 월간 십일절",
+      "who": "11번가 이용 고객",
+      "benefit": "패션·뷰티 7만원 이상 3,000원 쿠폰 매일 2장",
+      "deadline": "2026-12-11",
+      "deadline_note": "1일부터 11일간 진행, 쿠폰은 ID당 매…",
+      "how": "11번가 '월간 십일절' 기획전에서 쿠폰 받기",
+      "source_name": "11번가 공식 보도자료",
+      "source_url": "https://www.11stcorp.com/pr/detail?contentId=1859",
+      "checked": "2026-12-02 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    484,
+    485
+  ],
+  "tg_sent_at": 1796202862
+}
