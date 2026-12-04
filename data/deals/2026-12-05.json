@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-05",
+  "created_at": "2026-12-04T19:10+09:00",
+  "status": "draft",
+  "headline": "주말 전 챙길 혜택 3가지",
+  "items": [
+    {
+      "category": "할인",
+      "title": "이마트 고래잇 내일 마감",
+      "who": "이마트 이용 고객",
+      "benefit": "한우 등심·딸기·생굴 등 50% 할인",
+      "deadline": "2026-12-06",
+      "deadline_note": "한우는 행사카드, 딸기·생굴은 신세계포인트…",
+      "how": "이마트 매장에서 행사 상품 구매",
+      "source_name": "신세계그룹 뉴스룸(이마트 보도자료)",
+      "source_url": "https://www.shinsegaegroupnewsroom.com/emart-hosts-final-goraeit-festa-of-2026/",
+      "checked": "2026-12-04 공식 페이지 확인"
+    },
+    {
+      "category": "지원금",
+      "title": "반값여행 산청·장흥 신청",
+      "who": "인접 지역 거주자 외 누구나",
+      "benefit": "여행 경비 50% 지역화폐 환급(청년 70%)",
+      "deadline": "2026-12-08",
+      "deadline_note": "산청 12/8 18시, 장흥 12/11 1…",
+      "how": "가려는 군 반값여행 페이지에서 사전 신청",
+      "source_name": "한국관광공사 대한민국 구석구석",
+      "source_url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do",
+      "checked": "2026-12-04 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "파리바게뜨 케이크 사전예약",
+      "who": "크리스마스 케이크 예약 고객",
+      "benefit": "파바앱 대표 케이크 3종 최대 30%",
+      "deadline": "2026-12-19",
+      "deadline_note": "채널별 마감 다름(카톡 선물하기 12/17…",
+      "how": "파바앱·해피오더·카카오톡에서 예약",
+      "source_name": "파리바게뜨 공식 홈페이지",
+      "source_url": "https://www.paris.co.kr/promotion/holiday-2026-preorder/",
+      "checked": "2026-12-04 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    502,
+    503
+  ],
+  "tg_sent_at": 1796378451
+}
