@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "created_at": "2026-12-05T18:02+09:00",
+  "status": "draft",
+  "headline": "12월 9일 마감 인형 할인",
+  "items": [
+    {
+      "category": "할인",
+      "title": "배라 니키 하트 인형 사전예약",
+      "who": "크리스마스 케이크 함께 구매 고객",
+      "benefit": "케이크와 함께 사면 인형 최대 9천원 할인",
+      "deadline": "2026-12-09",
+      "deadline_note": "채널별 할인액 다름, 수령 12/16~20",
+      "how": "배라앱·해피오더·카톡·당근에서 예약",
+      "source_name": "배스킨라빈스 공식 보도자료",
+      "source_url": "https://www.baskinrobbins.co.kr/information-center/press/view.php?seq=1502",
+      "checked": "2026-12-05 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    513,
+    514
+  ],
+  "tg_sent_at": 1796461515
+}
