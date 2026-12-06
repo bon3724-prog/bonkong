@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07",
+  "created_at": "2026-12-06T18:30+09:00",
+  "status": "draft",
+  "headline": "노인일자리 신청 24일 마감",
+  "items": [
+    {
+      "category": "신청 마감",
+      "title": "2027 노인일자리 참여자 모집",
+      "who": "60·65세 이상 (사업 유형별 조건 다름)",
+      "benefit": "내년 공익활동·역량활용 등 노인일자리 참여",
+      "deadline": "2026-12-24",
+      "deadline_note": "지역·수행기관마다 접수 일정이 다를 수 있음",
+      "how": "주소지 수행기관 방문 또는 '노인일자리 여기'",
+      "source_name": "보건복지부 보도자료(KDI 경제정보센터 게재)",
+      "source_url": "https://eiec.kdi.re.kr/policy/materialView.do?num=290189",
+      "checked": "2026-12-06 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    520,
+    521
+  ],
+  "tg_sent_at": 1796547980
+}
