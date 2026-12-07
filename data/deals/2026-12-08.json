@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-08",
+  "created_at": "2026-12-07T21:10+09:00",
+  "status": "draft",
+  "headline": "연말 지원금·할인 4가지",
+  "items": [
+    {
+      "category": "지원금",
+      "title": "경기 통큰세일 최대 20% 환급",
+      "who": "카드형 경기지역화폐 이용자",
+      "benefit": "2만원 이상 결제 시 최대 20% 환급",
+      "deadline": "2026-12-10",
+      "deadline_note": "1일 최대 2만원·1인 최대 6만원, 예산…",
+      "how": "참여 상권 가맹점에서 지역화폐로 결제",
+      "source_name": "경기도",
+      "source_url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=279198673&bsIdx=838&bcIdx=0&menuId=1534",
+      "checked": "2026-12-07 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "아모레몰 겨울 아세페",
+      "who": "아모레몰 회원",
+      "benefit": "최대 25% 쿠폰 (20만원 이상 구매 시)",
+      "deadline": "2026-12-22",
+      "deadline_note": "쿠폰은 1일 1회 다운로드, 조기 종료될 …",
+      "how": "아모레몰에서 쿠폰 받고 결제",
+      "source_name": "아모레몰 공식 이벤트 페이지",
+      "source_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15273",
+      "checked": "2026-12-07 공식 페이지 확인"
+    },
+    {
+      "category": "지원금",
+      "title": "에너지바우처 올해 신청 마감",
+      "who": "기초생활 급여 수급 + 노인·영유아 등 세대",
+      "benefit": "1인 세대 295,200원~4인 이상 701,300원",
+      "deadline": "2026-12-31",
+      "deadline_note": "2026년도 신규 신청 마감일",
+      "how": "행정복지센터 방문 또는 복지로 온라인",
+      "source_name": "한국에너지공단 에너지바우처",
+      "source_url": "https://www.energyv.or.kr/info/support_info.do",
+      "checked": "2026-12-07 공식 페이지 확인"
+    },
+    {
+      "category": "지원금",
+      "title": "문화누리카드 연내 사용",
+      "who": "올해 문화누리카드를 발급받은 분",
+      "benefit": "1인 연 15만원, 남은 금액은 이월 안 됨",
+      "deadline": "2026-12-31",
+      "deadline_note": "23시59분 지나면 잔액 국고 자동 반납",
+      "how": "문화누리카드 가맹점에서 카드 결제",
+      "source_name": "문화누리(문화체육관광부)",
+      "source_url": "https://www.mnuri.kr/useOfCard/useInfo.do",
+      "checked": "2026-12-07 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    532,
+    533
+  ],
+  "tg_sent_at": 1796644782
+}
