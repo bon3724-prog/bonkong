@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "created_at": "2026-12-08T19:05+09:00",
+  "status": "draft",
+  "headline": "이번 주 챙길 혜택 2가지",
+  "items": [
+    {
+      "category": "할인",
+      "title": "뚜레쥬르 케이크 사전예약",
+      "who": "뚜레쥬르 앱 이용자 누구나",
+      "benefit": "홀리데이 제품 35종 최대 30% 할인",
+      "deadline": "2026-12-22",
+      "deadline_note": "픽업은 12월 18일~25일, 예약 때 고…",
+      "how": "뚜레쥬르 공식 앱에서 사전예약",
+      "source_name": "CJ푸드빌 공식 보도자료(CJ뉴스룸)",
+      "source_url": "https://cjnews.cj.net/%ed%95%a0%ec%9d%b8%eb%b3%b4%eb%8b%a4-%ec%a4%91%ec%9a%94%ed%95%9c-%ea%b2%8c-%ec%9e%88%eb%8b%a4-%eb%9a%9c%eb%a0%88%ec%a5%ac%eb%a5%b4%ec%97%90%ec%84%9c-%ed%99%80%eb%a6%ac%eb%8d%b0/",
+      "checked": "2026-12-08 공식 페이지 확인"
+    },
+    {
+      "category": "지원금",
+      "title": "산림복지서비스이용권 신청",
+      "who": "기초수급·차상위·한부모·장애수당 수급자 등",
+      "benefit": "1인당 10만원 바우처(추첨 선정)",
+      "deadline": "2027-01-07",
+      "deadline_note": "14시까지(우편은 18시 도착분), 선착순…",
+      "how": "산림복지서비스이용권 누리집·모바일·우편",
+      "source_name": "한국산림복지진흥원 산림복지서비스이용권 공고",
+      "source_url": "https://www.forestcard.or.kr/board/selectBoardArticle.do?nttId=430&bbsId=BBSMSTR_000000000001&menuId=1060100&pageIndex=1&pageSize=10",
+      "checked": "2026-12-08 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    547,
+    548
+  ],
+  "tg_sent_at": 1796723402
+}
