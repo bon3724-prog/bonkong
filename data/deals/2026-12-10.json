@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-10",
+  "created_at": "2026-12-09T18:50+09:00",
+  "status": "draft",
+  "headline": "지금 챙길 혜택 3가지",
+  "items": [
+    {
+      "category": "지원금",
+      "title": "농식품바우처 신청 마감",
+      "who": "생계급여 가구 중 임산부·영유아·아동·청년 포함",
+      "benefit": "농식품 구매비 가구원 수별 월 4만~18.7만원",
+      "deadline": "2026-12-11",
+      "deadline_note": "바우처 발급·배송 고려해 12/11까지 신…",
+      "how": "누리집·☎1551-0857·주소지 동주민센터",
+      "source_name": "관악구청 농식품 바우처 사업 안내",
+      "source_url": "https://www.gwanak.go.kr/site/health/05/10501110000002025022102.jsp",
+      "checked": "2026-12-09 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "디지털 온누리상품권 10% 할인",
+      "who": "디지털온누리 앱 구매자",
+      "benefit": "7%→10% 할인, 1인 최대 100만원 추가 구매",
+      "deadline": "2026-12-31",
+      "deadline_note": "12/10 0시30분~12/31 23시30…",
+      "how": "디지털온누리 앱에서 구매 시 자동 적용",
+      "source_name": "중소벤처기업부(정책브리핑)",
+      "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977582",
+      "checked": "2026-12-09 공식 페이지 확인"
+    },
+    {
+      "category": "신청 마감",
+      "title": "국가장학금 1학기 1차 신청",
+      "who": "2027년 1학기 대학생·입학 예정자",
+      "benefit": "2027년 1학기 등록금 지원(소득 구간별)",
+      "deadline": "2027-01-07",
+      "deadline_note": "18시 마감, 서류·가구원 동의는 1/14…",
+      "how": "한국장학재단 누리집·앱에서 본인이 신청",
+      "source_name": "교육부(정책브리핑)",
+      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148976349",
+      "checked": "2026-12-09 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    558,
+    559
+  ],
+  "tg_sent_at": 1796808307
+}
