@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "created_at": "2026-12-11T20:50+09:00",
+  "status": "draft",
+  "headline": "소상공인 바우처 18일 마감",
+  "items": [
+    {
+      "category": "지원금",
+      "title": "소상공인 바우처 25만원 마감",
+      "who": "2025년 매출 0원초과 1억400만원 미만 소상공인",
+      "benefit": "사업체당 최대 25만원 (공과금·4대보험료 등에 사용)",
+      "deadline": "2026-12-18",
+      "deadline_note": "18시까지, 예산 소진 시 조기 마감될 수…",
+      "how": "소상공인24·바우처 누리집에서 온라인 신청",
+      "source_name": "중소벤처기업부(대한민국 정책브리핑)",
+      "source_url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148959666",
+      "checked": "2026-12-11 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    583,
+    584
+  ],
+  "tg_sent_at": 1796988194
+}

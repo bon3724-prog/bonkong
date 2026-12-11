@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-11",
+  "created_at": "2026-12-10T19:50+09:00",
+  "status": "draft",
+  "headline": "연말 전 챙길 신청 2가지",
+  "items": [
+    {
+      "category": "신청 마감",
+      "title": "서울 청년 시정 서포터즈 모집",
+      "who": "서울 거주 1998~2008년생 청년",
+      "benefit": "1.4~1.30 시정 근무, 일급 63,785원",
+      "deadline": "2026-12-15",
+      "deadline_note": "15일 17시까지, 전산 추첨으로 208명…",
+      "how": "서울시 누리집 모집 공고에서 온라인 신청",
+      "source_name": "서울시",
+      "source_url": "https://news.seoul.go.kr/gov/archives/582141",
+      "checked": "2026-12-10 공식 페이지 확인"
+    },
+    {
+      "category": "신청 마감",
+      "title": "올해 국가건강검진 연말 종료",
+      "who": "올해 대상자(20세 이상 짝수년도 출생자 등)",
+      "benefit": "일반건강검진 전액 무료(암검진 일부 10% 부담)",
+      "deadline": "2026-12-31",
+      "deadline_note": "연말엔 예약이 몰려요, 대상 여부 먼저 조회",
+      "how": "건보공단 누리집·앱에서 조회 후 기관 예약",
+      "source_name": "국민건강보험공단",
+      "source_url": "https://www.nhis.or.kr/nhis/healthin/wbhaca04500m01.do",
+      "checked": "2026-12-10 공식 페이지 확인"
+    }
+  ]
+}
