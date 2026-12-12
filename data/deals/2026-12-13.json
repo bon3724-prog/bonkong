@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-13",
+  "created_at": "2026-12-12T19:05+09:00",
+  "status": "draft",
+  "headline": "이번 주 마감 할인 2가지",
+  "items": [
+    {
+      "category": "할인",
+      "title": "LG U+ 멤버십 PLUS WEEK",
+      "who": "LG유플러스 고객",
+      "benefit": "스타벅스 아메리카노 1+1 등 제휴 쿠폰",
+      "deadline": "2026-12-18",
+      "deadline_note": "14일 시작, 제휴사별 1인 1회, 수량 …",
+      "how": "U+one 앱에서 제휴사 쿠폰 받기",
+      "source_name": "LG유플러스 뉴스룸 보도자료",
+      "source_url": "https://news.lguplus.com/23532",
+      "checked": "2026-12-12 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "파리바게뜨 홀리데이 케이크 예약",
+      "who": "케이크 사전예약 고객 누구나",
+      "benefit": "홀리데이 케이크 사전예약 최대 30% 혜택",
+      "deadline": "2026-12-19",
+      "deadline_note": "채널·제품별 혜택 다름, 예약 화면에서 확인",
+      "how": "파바앱·해피오더 등에서 사전예약",
+      "source_name": "파리바게뜨 공식 프로모션 페이지",
+      "source_url": "https://www.paris.co.kr/promotion/holiday-2026-preorder/",
+      "checked": "2026-12-12 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    595,
+    596
+  ],
+  "tg_sent_at": 1797068954
+}
