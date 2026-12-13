@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-14",
+  "created_at": "2026-12-13T23:40+09:00",
+  "status": "draft",
+  "headline": "내일 마감! 서울 청년 서포터즈",
+  "items": [
+    {
+      "category": "신청 마감",
+      "title": "서울 청년 시정 서포터즈 모집",
+      "who": "서울 거주 19~29세 청년(1998~2008년생)",
+      "benefit": "일급 63,785원, 만근 시 실수령액 약 151만 원",
+      "deadline": "2026-12-15",
+      "deadline_note": "17시까지, 전산 추첨으로 208명 선발",
+      "how": "서울시 누리집(분야별정보-행정-새소식) 온라인 신청",
+      "source_name": "서울시 (내 손안에 서울)",
+      "source_url": "https://mediahub.seoul.go.kr/archives/2020305",
+      "checked": "2026-12-13 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    606,
+    607
+  ],
+  "tg_sent_at": 1797171926
+}
