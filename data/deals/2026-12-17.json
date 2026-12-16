@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-17",
+  "created_at": "2026-12-16T20:45+09:00",
+  "status": "draft",
+  "headline": "이번 주 끝나는 혜택 2가지",
+  "items": [
+    {
+      "category": "신청 마감",
+      "title": "연말정산 미리보기 종료 임박",
+      "who": "연말정산을 하는 근로자",
+      "benefit": "예상 환급액·추가 납부액과 절세 정보 미리 확인",
+      "deadline": "2026-12-18",
+      "deadline_note": "이용기간 10.28~12.18, 무료 서비스",
+      "how": "홈택스 > 편리한 연말정산 > 미리보기",
+      "source_name": "국세청 (대한민국 정책브리핑)",
+      "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148974171",
+      "checked": "2026-12-16 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "이마트 국산 방어회 반값",
+      "who": "이마트 신세계포인트 적립 고객",
+      "benefit": "방어회 240g 39,800원 → 19,900원(50%)",
+      "deadline": "2026-12-20",
+      "deadline_note": "창립 33주년 행사, 12월 17일 시작",
+      "how": "이마트에서 구매 시 신세계포인트 적립",
+      "source_name": "신세계그룹 뉴스룸(이마트 보도자료)",
+      "source_url": "https://www.shinsegaegroupnewsroom.com/e-mart-33rd-anniversary-appreciation-event/",
+      "checked": "2026-12-16 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    638,
+    639
+  ],
+  "tg_sent_at": 1797420495
+}
