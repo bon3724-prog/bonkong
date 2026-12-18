@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-19",
+  "created_at": "2026-12-18T21:35+09:00",
+  "status": "draft",
+  "headline": "연말 마감 혜택 3가지",
+  "items": [
+    {
+      "category": "할인",
+      "title": "컬리 홀리데이마켓 최대 74%",
+      "who": "컬리 이용 고객",
+      "benefit": "기획전 최대 74% 할인 + 최대 15% 쿠폰",
+      "deadline": "2026-12-25",
+      "deadline_note": "쿠폰은 5만·8만원 이상 구매 시",
+      "how": "컬리 앱·웹 홀리데이마켓 기획전",
+      "source_name": "컬리 뉴스룸 보도자료",
+      "source_url": "https://newsroom.kurlycorp.com/kurly-holidaymarket-2026/",
+      "checked": "2026-12-18 공식 페이지 확인"
+    },
+    {
+      "category": "신청 마감",
+      "title": "국가 일반건강검진 연말 종료",
+      "who": "올해 일반건강검진 대상자",
+      "benefit": "2026년 일반건강검진 기간 내 수검",
+      "deadline": "2026-12-31",
+      "deadline_note": "확진검사는 다음 해 3월 31일까지",
+      "how": "건강보험공단 누리집 검진대상 조회 후 수검",
+      "source_name": "국민건강보험공단",
+      "source_url": "https://www.nhis.or.kr/nhis/healthin/wbhaca04500m01.do",
+      "checked": "2026-12-18 공식 페이지 확인"
+    },
+    {
+      "category": "지원금",
+      "title": "고향사랑기부 연말 세액공제",
+      "who": "주소지 외 지자체에 기부하는 개인",
+      "benefit": "10만원까지 전액 세액공제 + 답례품(30% 이내)",
+      "deadline": "2026-12-31",
+      "deadline_note": "올해 연말정산 반영 기준, 낼 세금 없으면…",
+      "how": "고향사랑e음 또는 농협은행·지역농협",
+      "source_name": "울산광역시 고향사랑기부제 안내",
+      "source_url": "https://www.ulsan.go.kr/u/tax/contents.do?mId=001004013001000000",
+      "checked": "2026-12-18 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    660,
+    661
+  ],
+  "tg_sent_at": 1797596277
+}
