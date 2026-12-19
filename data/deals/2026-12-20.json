@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-20",
+  "created_at": "2026-12-19T20:40+09:00",
+  "status": "draft",
+  "headline": "연말 마감 혜택 2가지",
+  "items": [
+    {
+      "category": "지원금",
+      "title": "소상공인 바우처 25만원",
+      "who": "'25년 매출 1억400만원 미만 영업 중 소상공인",
+      "benefit": "공과금·4대보험료·차량연료비 등 25만원 한도",
+      "deadline": "2026-12-31",
+      "deadline_note": "18시까지, 예산 소진 시 조기 마감",
+      "how": "소상공인24 또는 소상공인경영안정바우처.kr",
+      "source_name": "중소벤처기업부 수정 공고(기업마당)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128398",
+      "checked": "2026-12-19 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "배스킨라빈스 성탄 케이크 할인",
+      "who": "23,000원 이상 케이크 매장 구매 고객",
+      "benefit": "카카오·네이버페이 앱 결제 30%, 해피앱 더해 최대 40%",
+      "deadline": "2026-12-27",
+      "deadline_note": "케이크 소진 시 종료, 일부 점포 제외",
+      "how": "매장에서 카카오페이·네이버페이 앱 전액 결제",
+      "source_name": "배스킨라빈스 공식 이벤트",
+      "source_url": "https://www.baskinrobbins.co.kr/play/event/view.php?seq=680",
+      "checked": "2026-12-19 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    671,
+    672
+  ],
+  "tg_sent_at": 1797679382
+}
