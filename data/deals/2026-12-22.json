@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "created_at": "2026-12-21T23:55+09:00",
+  "status": "draft",
+  "headline": "청년 문화패스 연말 마감",
+  "items": [
+    {
+      "category": "지원금",
+      "title": "청년문화예술패스 결제 마감",
+      "who": "2006~2007년생 패스 발급 청년",
+      "benefit": "공연·전시·영화·도서 최대 20만원",
+      "deadline": "2026-12-31",
+      "deadline_note": "결제일 기준, 공연·전시는 27.2.28 …",
+      "how": "협력 예매처·서점에서 온라인 결제(오프라인 불가)",
+      "source_name": "청년문화예술패스 공식 누리집(한국문화예술위원회)",
+      "source_url": "https://youthculturepass.or.kr/kr/bbs/list.do?menuSn=204984&bbsId=B0000080&searchCate=001",
+      "checked": "2026-12-21 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    692,
+    693
+  ],
+  "tg_sent_at": 1797863006
+}
