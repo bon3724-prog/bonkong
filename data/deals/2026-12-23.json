@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-23",
+  "created_at": "2026-12-22T20:10+09:00",
+  "status": "draft",
+  "headline": "연말까지 챙길 할인 2가지",
+  "items": [
+    {
+      "category": "할인",
+      "title": "파리바게뜨 홀리데이 케이크 할인",
+      "who": "파리바게뜨 매장에서 홀리데이 케이크 사는 분",
+      "benefit": "Npay QR 1만원, 해피포인트플러스 50%(최대1.5만원)",
+      "deadline": "2026-12-25",
+      "deadline_note": "50%는 12/22부터 기간 내 1회 선착…",
+      "how": "매장 결제 시 Npay QR·해피포인트플러스 단독 결제",
+      "source_name": "파리바게뜨 공식 프로모션",
+      "source_url": "https://www.paris.co.kr/promotion/2026-holiday-cake/",
+      "checked": "2026-12-22 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "디지털 온누리상품권 10% 할인",
+      "who": "디지털온누리 앱으로 상품권 사는 분",
+      "benefit": "할인율 7%→10%, 특별할인 1인 100만원 한도",
+      "deadline": "2026-12-31",
+      "deadline_note": "23시 30분까지, 예산 소진 시 조기 마감",
+      "how": "디지털온누리 앱에서 구매 시 자동 적용",
+      "source_name": "중소벤처기업부 보도자료(KDI 경제정보센터 게재)",
+      "source_url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291024",
+      "checked": "2026-12-22 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    699,
+    700
+  ],
+  "tg_sent_at": 1797936705
+}
