@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-27",
+  "created_at": "2026-12-26T21:50+09:00",
+  "status": "draft",
+  "headline": "31일에 끝나는 2가지",
+  "items": [
+    {
+      "category": "신청 마감",
+      "title": "국가 일반건강검진 올해 마감",
+      "who": "올해 일반건강검진 대상자(2년마다 1회)",
+      "benefit": "국가 일반건강검진, 올해 검진기간 12월 31일 종료",
+      "deadline": "2026-12-31",
+      "deadline_note": "확진검사는 다음 해 3월 31일까지",
+      "how": "건보공단 누리집·앱에서 대상 조회 후 검진기관 방문",
+      "source_name": "국민건강보험공단",
+      "source_url": "https://www.nhis.or.kr/nhis/healthin/wbhaca04500m01.do",
+      "checked": "2026-12-26 공식 페이지 확인"
+    },
+    {
+      "category": "지원금",
+      "title": "고향사랑기부 연내 세액공제",
+      "who": "주소지 외 지자체에 기부하는 개인",
+      "benefit": "10만원까지 전액 세액공제+답례품(기부액 30% 이내)",
+      "deadline": "2026-12-31",
+      "deadline_note": "31일까지 기부해야 올해 연말정산에 반영",
+      "how": "고향사랑기부 플랫폼(농협은행 등)에서 기부",
+      "source_name": "행정안전부(정책브리핑)",
+      "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148957166",
+      "checked": "2026-12-26 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    743,
+    744
+  ],
+  "tg_sent_at": 1798288020
+}
