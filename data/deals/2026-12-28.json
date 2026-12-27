@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "created_at": "2026-12-28T01:55+09:00",
+  "status": "draft",
+  "headline": "서울 청년 AI 무료 신청",
+  "items": [
+    {
+      "category": "지원금",
+      "title": "서울 청년 AI 1년 무료 이용권",
+      "who": "서울 거주 19~29세 청년(1998~2008년생)",
+      "benefit": "상용 AI 유료 기능 12개월 무료, 50만 명",
+      "deadline": "2027-01-29",
+      "deadline_note": "17시까지. 일반 접수는 1월 4일 10시…",
+      "how": "청년몽땅정보통(youth.seoul.go.kr)에서 신청",
+      "source_name": "서울시(내 손안에 서울)",
+      "source_url": "https://mediahub.seoul.go.kr/archives/2020396",
+      "checked": "2026-12-28 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    754,
+    755
+  ],
+  "tg_sent_at": 1798389389
+}
