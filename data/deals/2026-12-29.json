@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-29",
+  "created_at": "2026-12-28T19:50+09:00",
+  "status": "draft",
+  "headline": "연말연시 챙길 혜택 3가지",
+  "items": [
+    {
+      "category": "지원금",
+      "title": "국가장학금 1학기 신청 마감",
+      "who": "대학생·예비 신입생",
+      "benefit": "등록금 지원, 지방국립대 전액 장학금도",
+      "deadline": "2027-01-07",
+      "deadline_note": "마감일 18시까지",
+      "how": "한국장학재단 홈페이지에서 신청",
+      "source_name": "대한민국 정책브리핑(한국장학재단 안내)",
+      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148976437",
+      "checked": "2026-12-28 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "이마트 창립 33주년 2차 할인",
+      "who": "이마트 이용 고객",
+      "benefit": "블랙앵거스 구이용 최대 50% 할인",
+      "deadline": "2026-12-30",
+      "deadline_note": "신세계포인트 적립 시 할인가 적용",
+      "how": "이마트에서 구매 시 신세계포인트 적립",
+      "source_name": "신세계그룹 뉴스룸(이마트 보도자료)",
+      "source_url": "https://www.shinsegaegroupnewsroom.com/e-marts-33rd-anniversary-second-round-of-discount-events/",
+      "checked": "2026-12-28 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "신세계百 설 선물 사전예약",
+      "who": "설 선물 준비하는 누구나",
+      "benefit": "선물세트 약 400종, 상품별 최대 60% 할인",
+      "deadline": "2027-01-17",
+      "deadline_note": "",
+      "how": "신세계백화점 설 선물 사전예약 이용",
+      "source_name": "신세계그룹 뉴스룸(신세계백화점 보도자료)",
+      "source_url": "https://www.shinsegaegroupnewsroom.com/shinsegae-opens-lunar-new-year-gift-pre-orders/",
+      "checked": "2026-12-28 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    761,
+    762
+  ],
+  "tg_sent_at": 1798454239
+}
