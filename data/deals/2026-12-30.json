@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-30",
+  "created_at": "2026-12-29T22:01+09:00",
+  "status": "draft",
+  "headline": "12월 31일 마감 혜택 2가지",
+  "items": [
+    {
+      "category": "지원금",
+      "title": "에너지바우처 내일 신청 마감",
+      "who": "기초생활수급 가구 중 노인·영유아·장애인 등",
+      "benefit": "1인 295,200원~4인 이상 701,300원(연간)",
+      "deadline": "2026-12-31",
+      "deadline_note": "12월 말 2~3일 신청 일시 중단 기간 …",
+      "how": "복지로 온라인 또는 행정복지센터 방문",
+      "source_name": "한국에너지공단 에너지바우처",
+      "source_url": "https://www.energyv.or.kr/info/support_info.do",
+      "checked": "2026-12-29 공식 페이지 확인"
+    },
+    {
+      "category": "지원금",
+      "title": "청년문화예술패스 사용 마감",
+      "who": "2026 청년문화예술패스를 받은 청년",
+      "benefit": "받은 포인트로 공연·전시·영화·도서 결제",
+      "deadline": "2026-12-31",
+      "deadline_note": "잔액은 누리집 마이페이지에서 확인",
+      "how": "NOL티켓·YES24·CGV 등 협력처 온라인 결제",
+      "source_name": "문화체육관광부(정책브리핑)",
+      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975643",
+      "checked": "2026-12-29 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    768,
+    769
+  ],
+  "tg_sent_at": 1798549502
+}
