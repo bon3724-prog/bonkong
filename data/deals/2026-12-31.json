@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "created_at": "2026-12-30T18:30+09:00",
+  "status": "draft",
+  "headline": "새해 첫 주 챙길 혜택 2가지",
+  "items": [
+    {
+      "category": "할인",
+      "title": "이마트 새해 고래잇 페스타",
+      "who": "이마트 매장 이용 고객",
+      "benefit": "한우 등심·러시아산 대게 행사카드 결제 시 50%",
+      "deadline": "2027-01-03",
+      "deadline_note": "한우·대게 반값은 1월 1~2일 이틀만",
+      "how": "이마트 매장에서 행사카드로 결제",
+      "source_name": "신세계그룹 뉴스룸(이마트 보도자료)",
+      "source_url": "https://www.shinsegaegroupnewsroom.com/emart-launches-upgraded-new-year-goraeit-festa/",
+      "checked": "2026-12-30 공식 페이지 확인"
+    },
+    {
+      "category": "지원금",
+      "title": "산림복지바우처 10만원 신청",
+      "who": "기초수급·차상위·장애수당·한부모 등",
+      "benefit": "1인당 10만원 이용권 (추첨 선정)",
+      "deadline": "2027-01-07",
+      "deadline_note": "온라인 14시까지, 우편은 18시 도착분까지",
+      "how": "forestcard.or.kr 온라인 또는 우편 신청",
+      "source_name": "한국산림복지진흥원",
+      "source_url": "https://forestcard.or.kr/board/selectBoardArticle.do?nttId=430&bbsId=BBSMSTR_000000000001&menuId=1060100&pageIndex=1&pageSize=10",
+      "checked": "2026-12-30 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    779,
+    780
+  ],
+  "tg_sent_at": 1798621658
+}
