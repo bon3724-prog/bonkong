@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "created_at": "2026-12-31T21:50+09:00",
+  "status": "draft",
+  "headline": "새해 첫 주 챙길 혜택 2가지",
+  "items": [
+    {
+      "category": "할인",
+      "title": "11번가 새해 첫 월간 십일절",
+      "who": "11번가 이용자 누구나",
+      "benefit": "패션·뷰티 11% 쿠폰 최대 4,000원, 타임딜 최대 68%",
+      "deadline": "2027-01-11",
+      "deadline_note": "쿠폰은 3만5,000원 이상 구매 시, I…",
+      "how": "11번가에서 쿠폰 받은 뒤 결제",
+      "source_name": "11번가 공식 보도자료",
+      "source_url": "https://www.11stcorp.com/pr/detail?contentId=1869",
+      "checked": "2026-12-31 공식 페이지 확인"
+    },
+    {
+      "category": "신청 마감",
+      "title": "서울 매력일자리 참여자 모집",
+      "who": "서울 거주 18세 이상 미취업자(재학생 제외)",
+      "benefit": "시급 12,757원(서울형 생활임금), 하루 최대 8시간",
+      "deadline": "2027-01-08",
+      "deadline_note": "접수는 1월 4일(월)부터 5일간, 1인 …",
+      "how": "서울일자리포털(job.seoul.go.kr) 온라인 접수",
+      "source_name": "서울시",
+      "source_url": "https://job.seoul.go.kr/hmpg/bdmg/noti/bordContDetail.do?bbs_no=1&pst_no=635A848D0252049AE063C0A8A028B477",
+      "checked": "2026-12-31 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    792,
+    793
+  ],
+  "tg_sent_at": 1798720475
+}
