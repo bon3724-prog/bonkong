@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-02",
+  "created_at": "2027-01-01T19:20+09:00",
+  "status": "draft",
+  "headline": "주말 챙길 할인 2가지",
+  "items": [
+    {
+      "category": "할인",
+      "title": "이마트 고래잇 페스타 내일 마감",
+      "who": "이마트 매장 이용 고객",
+      "benefit": "1월 2~3일 10만원 이상 결제 시 e머니 5천점",
+      "deadline": "2027-01-03",
+      "deadline_note": "신세계포인트 적립·앱 응모 필수, 1·2차…",
+      "how": "이마트앱에서 응모 후 매장 결제",
+      "source_name": "신세계그룹 뉴스룸(이마트 보도자료)",
+      "source_url": "https://www.shinsegaegroupnewsroom.com/emart-launches-upgraded-new-year-goraeit-festa/",
+      "checked": "2027-01-01 공식 페이지 확인"
+    },
+    {
+      "category": "할인",
+      "title": "2027 삼성전자 세일 페스타",
+      "who": "삼성 가전·자급제 스마트폰 구매 고객",
+      "benefit": "2개 이상 함께 사면 포인트, 최대 700만원 상당",
+      "deadline": "2027-02-15",
+      "deadline_note": "행사 품목 구독 시 7개월간 월 구독료 5…",
+      "how": "전국 삼성 매장·삼성닷컴에서 구매",
+      "source_name": "삼성전자 뉴스룸",
+      "source_url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0-%EB%8D%94%ED%95%98%EA%B3%A0-%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%ED%98%9C%ED%83%9D-%EB%84%93%ED%9E%8C-2027-%EC%82%BC",
+      "checked": "2027-01-01 공식 페이지 확인"
+    }
+  ],
+  "tg_message_ids": [
+    799,
+    800
+  ],
+  "tg_sent_at": 1798797917
+}
